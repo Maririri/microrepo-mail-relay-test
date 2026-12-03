@@ -1,0 +1,8 @@
+{% extends "emails/base.html" %}
+{% block subject %}{{ masked_address }} was deleted{% endblock %}
+{% block content %}
+  <p>This message uses the classic Relaybox layout.</p>
+  <p>Its senders, their reply addresses and its delivery records were deleted with it.</p>
+  <p>Emails sent to {{ masked_address }} are now refused.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "emails/base.html" %}
+{% block subject %}We ignored a forged bounce{% endblock %}
+{% block content %}
+  <p>Your team's Relaybox workspace sent this message.</p>
+  <p>Only bounces sent to the signed return path of a delivery can mark it bounced.</p>
+  <p>We received a bounce for {{ masked_address }} whose return path was not signed by us.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

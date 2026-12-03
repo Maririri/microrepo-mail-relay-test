@@ -1,0 +1,8 @@
+{% extends "emails/base.html" %}
+{% block subject %}A reply was blocked{% endblock %}
+{% block content %}
+  <p>Your team's Relaybox workspace sent this message.</p>
+  <p>Only your own mailbox can reply through a reply address. The reply was blocked and not sent to the sender.</p>
+  <p>Someone tried to send a reply through the reply address of {{ sender_address }} from {{ from_address }}, which is not your inbox.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "emails/base.html" %}
+{% block subject %}You blocked {{ sender_address }}{% endblock %}
+{% block content %}
+  <p>Your team's Relaybox workspace sent this message.</p>
+  <p>The sender is not told. Their incoming emails are recorded as blocked in your delivery log.</p>
+  <p>Emails from {{ sender_address }} to {{ masked_address }} will no longer be forwarded to your inbox.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

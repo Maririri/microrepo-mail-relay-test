@@ -1,0 +1,8 @@
+{% extends "emails/base.html" %}
+{% block subject %}New senders this week{% endblock %}
+{% block content %}
+  <p>Your team's Relaybox workspace sent this message.</p>
+  <p>Each new sender got a contact and a reverse address the first time they wrote.</p>
+  <p>{{ count }} new senders emailed your masked addresses this week.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

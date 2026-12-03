@@ -1,0 +1,8 @@
+{% extends "emails/base.html" %}
+{% block subject %}Your reply was sent from {{ masked_address }}{% endblock %}
+{% block content %}
+  <p>This message uses the classic Relaybox layout.</p>
+  <p>When you answer a forwarded email, you reply to the sender's reply address. Relaybox sends the reply on to the original sender, so your real inbox stays hidden.</p>
+  <p>Your reply to {{ sender_address }} was delivered from your masked address {{ masked_address }}.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "emails/base.html" %}
+{% block subject %}Bounce while forwarding{% endblock %}
+{% block content %}
+  <p>Your team's Relaybox workspace sent this message.</p>
+  <p>Forwarded emails carry a return path that marks them as the forward leg, so a bounce tells us the problem is your inbox and not the sender.</p>
+  <p>An email could not be forwarded to your mailbox and bounced during the forward phase.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

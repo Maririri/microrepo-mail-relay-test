@@ -1,0 +1,8 @@
+{% extends "emails/base.html" %}
+{% block subject %}You replied from a paused masked address{% endblock %}
+{% block content %}
+  <p>This message uses the classic Relaybox layout.</p>
+  <p>Replies are still sent from the masked address; only incoming email is blocked.</p>
+  <p>You replied through a reply address of {{ masked_address }} while forwarding was paused.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}
