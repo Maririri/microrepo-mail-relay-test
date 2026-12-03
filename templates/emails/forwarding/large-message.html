@@ -1,0 +1,7 @@
+{% extends "emails/base.html" %}
+{% block subject %}A large email was forwarded without attachments{% endblock %}
+{% block content %}
+  <p>The email from {{ sender_address }} was too large to forward in full to your mailbox.</p>
+  <p>We forwarded the message text and kept the original sender hidden behind its reply address.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "emails/base.html" %}
+{% block subject %}Your masked address just forwarded its first email{% endblock %}
+{% block content %}
+  <p>{{ masked_address }} received its first email, from {{ sender_address }}. We forwarded it to your inbox {{ inbox }}.</p>
+  <p>When an email is sent to a masked address, Relaybox forwards the incoming email to your mailbox and replaces the original sender with a reply address, so you can answer without revealing your inbox.</p>
+  <p>Every incoming email is processed the same way: we look the sender up, create the sender if it is new, and forward the message.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

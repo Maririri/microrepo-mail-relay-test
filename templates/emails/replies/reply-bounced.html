@@ -1,0 +1,7 @@
+{% extends "emails/base.html" %}
+{% block subject %}Your reply could not be delivered{% endblock %}
+{% block content %}
+  <p>Your reply to {{ sender_address }}, sent from {{ masked_address }}, bounced.</p>
+  <p>The bounce came back to the return path we set for replies, so we marked the reply as bounced in your delivery log.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

@@ -1,0 +1,7 @@
+{% extends "emails/base.html" %}
+{% block subject %}Forwarding is paused for {{ masked_address }}{% endblock %}
+{% block content %}
+  <p>Emails sent to {{ masked_address }} are no longer forwarded to your mailbox.</p>
+  <p>Incoming email for a disabled masked address is blocked instead of forwarded. Turn forwarding back on from the dashboard to receive it again.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

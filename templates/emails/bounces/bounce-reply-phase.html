@@ -1,0 +1,7 @@
+{% extends "emails/base.html" %}
+{% block subject %}Bounce while replying{% endblock %}
+{% block content %}
+  <p>A reply you sent from {{ masked_address }} bounced during the reply phase.</p>
+  <p>Replies carry a return path that marks them as the reply leg, so we can tell that the original sender's server refused your reply.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

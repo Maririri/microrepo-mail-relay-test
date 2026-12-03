@@ -1,0 +1,7 @@
+{% extends "emails/base.html" %}
+{% block subject %}Welcome to Relaybox{% endblock %}
+{% block content %}
+  <p>Create a masked address for every site you sign up to. Emails sent to it are forwarded to your inbox.</p>
+  <p>Reply from your inbox and we send the reply from the masked address, so senders never learn your real address.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

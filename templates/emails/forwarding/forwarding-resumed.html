@@ -1,0 +1,7 @@
+{% extends "emails/base.html" %}
+{% block subject %}Forwarding resumed for {{ masked_address }}{% endblock %}
+{% block content %}
+  <p>We are forwarding incoming emails for {{ masked_address }} to {{ inbox }} again.</p>
+  <p>Senders who wrote while forwarding was paused were not told; their emails were blocked.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

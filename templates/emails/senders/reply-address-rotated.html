@@ -1,0 +1,7 @@
+{% extends "emails/base.html" %}
+{% block subject %}A sender's reply address was replaced{% endblock %}
+{% block content %}
+  <p>We replaced the reply address used for {{ sender_address }}.</p>
+  <p>Replies you send to the old reverse address are no longer delivered to the sender.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}

@@ -1,0 +1,7 @@
+{% extends "emails/base.html" %}
+{% block subject %}You unblocked {{ sender_address }}{% endblock %}
+{% block content %}
+  <p>We forward emails from {{ sender_address }} to your mailbox again.</p>
+  <p>The sender keeps the reply address it had before it was blocked.</p>
+  <p><a href="{{ dashboard_url }}">Open your dashboard</a></p>
+{% endblock %}
